@@ -1,0 +1,1 @@
+import{j as s,m as d}from"./proxy.CtEBnaZr.js";function t({children:r,className:o="",hover:a=!0,noPadding:e=!1}){return s.jsx(d.div,{whileHover:a?{scale:1.02,y:-4}:void 0,transition:{duration:.2},className:`rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)]/60 shadow-lg backdrop-blur-xl ${e?"":"p-6"} ${o}`,children:r})}export{t as default};

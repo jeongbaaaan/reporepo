@@ -1,0 +1,1 @@
+import{j as o,m as a}from"./proxy.CtEBnaZr.js";function r({children:t,className:i="",delay:e=0}){return o.jsx(a.div,{initial:{opacity:0,y:30},whileInView:{opacity:1,y:0},viewport:{once:!0,margin:"-50px"},transition:{duration:.6,delay:e,ease:"easeOut"},className:i,style:{opacity:1},children:t})}export{r as default};
